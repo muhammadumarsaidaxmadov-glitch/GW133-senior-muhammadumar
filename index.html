@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Muhammadumar Phone - O'zbekistondagi eng zamonaviy va ishonchli smartfonlar hamda original aksessuarlar do'koni. iPhone, Samsung, Xiaomi va boshqa brendlar rasmiy kafolat bilan.">
+    <meta name="keywords" content="Muhammadumar Phone, telefon do'koni, iPhone Toshkent, Samsung Galaxy, smartfonlar, arzon telefonlar, muddatli to'lov">
+    <meta name="author" content="Muhammadumar Phone">
+    <title>Muhammadumar Phone | Zamonaviy Smartfonlar va Aksessuarlar Do'koni</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Asosiy CSS fayl -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         1. YUQORI REKLAMA PANELI (TOP ANNOUNCEMENT BAR)
+    ===================================================================== -->
+    <div class="top-promo-bar">
+        <div class="container top-promo-inner">
+            <div class="promo-left">
+                <span><i class="fa-solid fa-location-dot"></i> Toshkent sh., Shayxontohur tumani, Malika savdo majmuasi</span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-truck-fast"></i> O'zbekiston bo'ylab 24 soat ichida bepul yetkazib berish!</span>
+            </div>
+            <div class="promo-right">
+                <a href="tel:+998901234567" class="promo-phone">
+                    <i class="fa-solid fa-phone-volume"></i> +998 (90) 123-45-67
+                </a>
+                <span class="divider">|</span>
+                <span class="promo-badge">0% Muddatli to'lov</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. ASOSIY NAVIGATSIYA VA HEADER (MAIN HEADER)
+    ===================================================================== -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <!-- Brend Logotipi -->
+            <a href="index.html" class="brand-logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Muhammadumar</span>
+                    <span class="brand-sub">PHONE STORE</span>
+                </div>
+            </a>
+
+            <!-- Qidiruv paneli -->
+            <div class="header-search">
+                <form id="headerSearchForm" class="search-form">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="globalSearchInput" placeholder="iPhone 16 Pro Max, Galaxy S24 Ultra, AirPods..." autocomplete="off">
+                    <button type="submit" class="btn-search">Qidirish</button>
+                </form>
+                <!-- Jonli qidiruv natijalari -->
+                <div class="live-search-results" id="liveSearchResults"></div>
+            </div>
+
+            <!-- Foydalanuvchi harakatlari (Sevimlilar, Savatcha, Kabinet) -->
+            <div class="header-actions">
+                <button class="action-btn" id="openWishlistBtn" title="Sevimlilar">
+                    <div class="icon-wrap">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="badge-count" id="wishlistBadge">0</span>
+                    </div>
+                    <span class="action-label">Sevimlilar</span>
+                </button>
+
+                <button class="action-btn" id="openCartBtn" title="Savatcha">
+                    <div class="icon-wrap">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="badge-count" id="cartBadge">0</span>
+                    </div>
+                    <span class="action-label">Savatcha</span>
+                </button>
+
+                <button class="action-btn" id="openOrderModalDirect" title="Tezkor buyurtma">
+                    <div class="icon-wrap pink-soft-bg">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <span class="action-label">Aloqa</span>
+                </button>
+
+                <!-- Mobil menyu tugmasi -->
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Menyuni ochish">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Pastki Navigatsiya Menyusi -->
+        <nav class="navbar" id="navbar">
+            <div class="container navbar-inner">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> Bosh sahifa</a></li>
+                    <li><a href="products.html" class="nav-link"><i class="fa-solid fa-border-all"></i> Barcha mahsulotlar</a></li>
+                    <li><a href="products.html?brand=Apple" class="nav-link"><i class="fa-brands fa-apple"></i> iPhone</a></li>
+                    <li><a href="products.html?brand=Samsung" class="nav-link"><i class="fa-solid fa-mobile"></i> Samsung</a></li>
+                    <li><a href="products.html?brand=Xiaomi" class="nav-link"><i class="fa-solid fa-bolt"></i> Xiaomi</a></li>
+                    <li><a href="products.html?category=Aksessuarlar" class="nav-link"><i class="fa-solid fa-headphones"></i> Aksessuarlar</a></li>
+                    <li><a href="#flash-deals" class="nav-link hot-link"><i class="fa-solid fa-fire"></i> Aksiya va Chegirmalar</a></li>
+                    <li><a href="#footer-contact" class="nav-link"><i class="fa-solid fa-location-arrow"></i> Manzilimiz</a></li>
+                </ul>
+                <div class="navbar-promo-tag">
+                    <i class="fa-solid fa-gift"></i> Har bir xaridga himoya oynasi sovg'a!
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- =====================================================================
+         3. ASOSIY HERO SLIDER VA BANNER QISMI (HERO SECTION)
+    ===================================================================== -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Chap tarafdagi asosiy banner -->
+                <div class="hero-main-card">
+                    <div class="hero-content">
+                        <span class="hero-pill">
+                            <i class="fa-solid fa-sparkles"></i> Yangi 2026 Kolleksiya
+                        </span>
+                        <h1 class="hero-title">
+                            Kelajak texnologiyasi <span class="text-pink">Muhammadumar Phone</span> bilan qo'lingizda!
+                        </h1>
+                        <p class="hero-description">
+                            100% original iPhone, Samsung Galaxy va Xiaomi flagman smartfonlari. Rasmiy 1 yillik kafolat, boshlang'ich to'lovsiz muddatli xarid va tezkor yetkazib berish xizmati.
+                        </p>
+                        <div class="hero-cta-group">
+                            <a href="products.html" class="btn btn-primary btn-lg">
+                                Katalogga o'tish <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="#flash-deals" class="btn btn-outline-pink btn-lg">
+                                <i class="fa-solid fa-percent"></i> Chegirmalarni ko'rish
+                            </a>
+                        </div>
+
+                        <!-- Ishonch ko'rsatkichlari -->
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <strong>15,000+</strong>
+                                <span>Mamnun mijozlar</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <strong>100%</strong>
+                                <span>Original mahsulot</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <strong>12 oy</strong>
+                                <span>Rasmiy kafolat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Haqiqiy iPhone flagman rasmi -->
+                    <div class="hero-image-box">
+                        <div class="pink-glow-circle"></div>
+                        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=85" 
+                             alt="iPhone Pro Max Flagman Smartfoni" 
+                             class="hero-main-img">
+                        <!-- Suzuvchi mahsulot kartochkasi -->
+                        <div class="floating-product-badge">
+                            <div class="fp-icon"><i class="fa-brands fa-apple"></i></div>
+                            <div class="fp-info">
+                                <span class="fp-title">iPhone 16 Pro Max</span>
+                                <span class="fp-price">15 890 000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- O'ng tarafdagi 2 ta kichik promo kartochka -->
+                <div class="hero-side-cards">
+                    <div class="side-promo-card pink-gradient-card">
+                        <div class="side-promo-text">
+                            <span class="side-tag">Top Tanlov</span>
+                            <h3>Samsung Galaxy S24 Ultra</h3>
+                            <p>200 MP kamera va Galaxy AI imkoniyatlari</p>
+                            <a href="products.html?brand=Samsung" class="side-link">Sotib olish <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=450&q=80" 
+                             alt="Samsung Galaxy Smartfon" 
+                             class="side-promo-img">
+                    </div>
+
+                    <div class="side-promo-card white-pink-card">
+                        <div class="side-promo-text">
+                            <span class="side-tag dark-tag">Aksessuarlar</span>
+                            <h3>Apple AirPods Pro 2</h3>
+                            <p>Faol shovqinni yutish va kristall ovoz</p>
+                            <a href="products.html?category=Aksessuarlar" class="side-link">Ko'rish <i class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=450&q=80" 
+                             alt="Apple AirPods Pro" 
+                             class="side-promo-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. OMMABOP KATEGORIYALAR VA BRENDLAR (CATEGORIES SECTION)
+    ===================================================================== -->
+    <section class="categories-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Kategoriyalar</span>
+                    <h2 class="section-title">O'zingizga mos brendni tanlang</h2>
+                </div>
+                <a href="products.html" class="view-all-link">Barcha kategoriyalar <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="categories-grid">
+                <a href="products.html?brand=Apple" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=400&q=80" alt="Apple iPhone">
+                    </div>
+                    <h4>Apple iPhone</h4>
+                    <span>18 ta model</span>
+                </a>
+
+                <a href="products.html?brand=Samsung" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=400&q=80" alt="Samsung Galaxy">
+                    </div>
+                    <h4>Samsung Galaxy</h4>
+                    <span>24 ta model</span>
+                </a>
+
+                <a href="products.html?brand=Xiaomi" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=400&q=80" alt="Xiaomi Smartfonlar">
+                    </div>
+                    <h4>Xiaomi & Redmi</h4>
+                    <span>20 ta model</span>
+                </a>
+
+                <a href="products.html?category=Smartwatch" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=400&q=80" alt="Apple Watch va Smart Soatlar">
+                    </div>
+                    <h4>Smart Soatlar</h4>
+                    <span>12 ta model</span>
+                </a>
+
+                <a href="products.html?category=Aksessuarlar" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=400&q=80" alt="Simsiz Quloqchinlar">
+                    </div>
+                    <h4>Quloqchinlar</h4>
+                    <span>15 ta model</span>
+                </a>
+
+                <a href="products.html?category=Quvvatlagichlar" class="category-card">
+                    <div class="cat-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=400&q=80" alt="Original Quvvatlagichlar">
+                    </div>
+                    <h4>Zaryadlovchilar</h4>
+                    <span>10 ta model</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. ENG KO'P SOTILAYOTGAN SMARTFONLAR (FEATURED PRODUCTS)
+    ===================================================================== -->
+    <section class="featured-products section-padding bg-soft-pink">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Xit savdo</span>
+                    <h2 class="section-title">Eng mashhur smartfonlar</h2>
+                </div>
+                <!-- Tezkor filter tugmalari -->
+                <div class="filter-tabs" id="homeProductTabs">
+                    <button class="tab-btn active" data-filter="all">Barchasi</button>
+                    <button class="tab-btn" data-filter="Apple">iPhone</button>
+                    <button class="tab-btn" data-filter="Samsung">Samsung</button>
+                    <button class="tab-btn" data-filter="Xiaomi">Xiaomi</button>
+                    <button class="tab-btn" data-filter="Aksessuarlar">Aksessuarlar</button>
+                </div>
+            </div>
+
+            <!-- Mahsulotlar dinamik ravishda main.js orqali yuklanadi -->
+            <div class="products-grid" id="homeProductsGrid"></div>
+
+            <div class="text-center mt-40">
+                <a href="products.html" class="btn btn-primary btn-lg">
+                    Barcha mahsulotlarni ko'rish (20+) <i class="fa-solid fa-grid-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. KUN AKSİYASI VA CHEGIRMALAR TAYMERI (FLASH DEALS SECTION)
+    ===================================================================== -->
+    <section class="flash-deals-section section-padding" id="flash-deals">
+        <div class="container">
+            <div class="flash-banner">
+                <div class="flash-left">
+                    <span class="flash-badge"><i class="fa-solid fa-bolt"></i> Maxsus Taklif</span>
+                    <h2>Hafta chegirmalari: <span class="text-pink">20% gacha</span> arzonroq xarid qiling!</h2>
+                    <p>Faqat ushbu hafta davomida tanlangan flagman smartfonlar va original Apple aksessuarlari uchun maxsus narxlar amal qiladi.</p>
+                    
+                    <!-- Jonli vaqt taymeri -->
+                    <div class="countdown-timer" id="flashCountdown">
+                        <div class="time-box">
+                            <span id="timerDays">02</span>
+                            <small>Kun</small>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-box">
+                            <span id="timerHours">14</span>
+                            <small>Soat</small>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-box">
+                            <span id="timerMinutes">45</span>
+                            <small>Daqiqa</small>
+                        </div>
+                        <div class="time-sep">:</div>
+                        <div class="time-box">
+                            <span id="timerSeconds">30</span>
+                            <small>Soniya</small>
+                        </div>
+                    </div>
+
+                    <a href="products.html?discount=true" class="btn btn-primary btn-lg">
+                        Chegirmadagi modellarni ko'rish <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="flash-right">
+                    <div class="flash-product-showcase">
+                        <div class="discount-sticker">-15%</div>
+                        <img src="https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?auto=format&fit=crop&w=700&q=85" 
+                             alt="iPhone Pro Max Maxsus Aksiya">
+                        <div class="flash-card-caption">
+                            <h4>iPhone 15 Pro Max 256GB Natural Titanium</h4>
+                            <div class="price-row">
+                                <span class="new-price">13 490 000 so'm</span>
+                                <span class="old-price">15 800 000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. NIMA UCHUN MUHAMMADUMAR PHONE? (WHY CHOOSE US)
+    ===================================================================== -->
+    <section class="features-section section-padding bg-soft-pink">
+        <div class="container">
+            <div class="section-header text-center-header">
+                <span class="section-subtitle">Afzalliklarimiz</span>
+                <h2 class="section-title">Nima uchun minglab mijozlar bizni tanlaydi?</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>100% Original va IMEI</h3>
+                    <p>Barcha telefonlar zavod qadoqida, plombali holatda va UzIMEI tizimidan rasmiy ro'yxatdan o'tgan.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+                    <h3>Halol Muddatli To'lov</h3>
+                    <p>Pasport va plastik karta orqali 3 oydan 12 oygacha boshlang'ich to'lovsiz qulay bo'lib to'lash imkoniyati.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>Tezkor Yetkazib Berish</h3>
+                    <p>Toshkent shahri bo'ylab 2 soat ichida, barcha viloyatlarga esa 24 soat ichida eshigingizgacha yetkazamiz.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Trade-In Xizmati</h3>
+                    <p>Eski telefoningizni olib keling va uni adolatli narxda baholab, yangi modelga almashtirib keting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8. MIJOZLARIMIZ FIKRLARI (TESTIMONIALS)
+    ===================================================================== -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-subtitle">Mijozlar fikri</span>
+                    <h2 class="section-title">Bizdan xarid qilgan mijozlar nima deydi?</h2>
+                </div>
+                <div class="rating-summary">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span>4.9 / 5.0 (1,240+ sharhlar asosida)</span>
+                </div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="t-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="t-text">"Muhammadumar Phone do'konidan iPhone 16 Pro sotib oldim. Xizmat ko'rsatish darajasi juda yuqori, bonus sifatida original chexol va himoya oynasi ham qo'shib berishdi. Tavsiya qilaman!"</p>
+                    <div class="t-author">
+                        <div class="author-avatar">J</div>
+                        <div>
+                            <h5>Jasurbek Karimov</h5>
+                            <span>Toshkent shahri • iPhone 16 Pro xaridori</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="t-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="t-text">"Samarqandga buyurtma berdim, ertasi kuni ertalab qo'limga yetib keldi. Samsung Galaxy S24 Ultra juda ajoyib ekan, IMEI ham muammosiz ishladi. Rahmat katta!"</p>
+                    <div class="t-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <h5>Madina Rustamova</h5>
+                            <span>Samarqand • Galaxy S24 Ultra xaridori</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="t-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="t-text">"Eski iPhone 13 telefonimni Trade-In orqali topshirib, ustiga ozgina qo'shib yangi model oldim. Hech qanday ovoragarchiliksiz 15 daqiqada hal bo'ldi."</p>
+                    <div class="t-author">
+                        <div class="author-avatar">S</div>
+                        <div>
+                            <h5>Sardorbek Alimov</h5>
+                            <span>Toshkent shahri • Trade-In mijozi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         9. OBUNA VA KONSULTATSIYA BANNERI (NEWSLETTER / CALLBACK)
+    ===================================================================== -->
+    <section class="callback-section">
+        <div class="container">
+            <div class="callback-box">
+                <div class="callback-content">
+                    <h2>Telefon tanlashda ikkilanyapsizmi?</h2>
+                    <p>Raqamingizni qoldiring — mutaxassisimiz 5 daqiqa ichida qo'ng'iroq qilib, byudjetingizga mos eng yaxshi smartfonni tanlashga yordam beradi!</p>
+                </div>
+                <form class="callback-form" id="callbackForm">
+                    <input type="text" id="cbName" placeholder="Ismingiz" required>
+                    <input type="tel" id="cbPhone" placeholder="+998 (__) ___-__-__" required>
+                    <button type="submit" class="btn btn-white">Qo'ng'iroq kuting</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         10. FOOTER (PASTKI QISM)
+    ===================================================================== -->
+    <footer class="main-footer" id="footer-contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- 1-ustun: Do'kon haqida -->
+                <div class="footer-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="brand-name">Muhammadumar</span>
+                            <span class="brand-sub">PHONE STORE</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        "Muhammadumar Phone" — zamonaviy smartfonlar, planshetlar va original gadjetlar olami. Sifat, ishonch va mijozlar mamnuniyati bizning bosh maqsadimizdir.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2-ustun: Katalog -->
+                <div class="footer-col">
+                    <h4>Katalog</h4>
+                    <ul class="footer-links">
+                        <li><a href="products.html?brand=Apple">Apple iPhone smartfonlari</a></li>
+                        <li><a href="products.html?brand=Samsung">Samsung Galaxy flagmanlari</a></li>
+                        <li><a href="products.html?brand=Xiaomi">Xiaomi va Redmi modellari</a></li>
+                        <li><a href="products.html?category=Smartwatch">Apple Watch va Smart soatlar</a></li>
+                        <li><a href="products.html?category=Aksessuarlar">Original AirPods va aksessuarlar</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3-ustun: Mijozlar uchun -->
+                <div class="footer-col">
+                    <h4>Mijozlar uchun</h4>
+                    <ul class="footer-links">
+                        <li><a href="#flash-deals">Aksiya va chegirmalar</a></li>
+                        <li><a href="products.html">Muddatli to'lov shartlari</a></li>
+                        <li><a href="products.html">Trade-In almashtirish xizmati</a></li>
+                        <li><a href="products.html">Kafolat va servis markazi</a></li>
+                        <li><a href="products.html">Yetkazib berish va to'lov</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4-ustun: Aloqa ma'lumotlari -->
+                <div class="footer-col">
+                    <h4>Biz bilan bog'laning</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Shayxontohur tumani, Kichik halqa yo'li, Malika B-blok, 14-do'kon</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+998901234567">+998 (90) 123-45-67</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 09:00 dan 21:00 gacha (Dam olish kunlarisiz)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:info@muhammadumarphone.uz">info@muhammadumarphone.uz</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>Muhammadumar Phone</strong>. Barcha huquqlar himoyalangan.</p>
+                <div class="payment-methods">
+                    <span class="pay-badge">UZCARD</span>
+                    <span class="pay-badge">HUMO</span>
+                    <span class="pay-badge">Payme</span>
+                    <span class="pay-badge">Click</span>
+                    <span class="pay-badge">Uzum Nasiya</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         11. INTERAKTIV MODALLAR VA YON PANELLAR (DRAWERS & MODALS)
+    ===================================================================== -->
+    <!-- Orqa fon qoraytirgich -->
+    <div class="overlay-backdrop" id="overlayBackdrop"></div>
+
+    <!-- SAVATCHA YON PANELI (CART DRAWER) -->
+    <aside class="side-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping text-pink"></i> Savatchangiz</h3>
+            <button class="close-drawer-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="cartItemsContainer">
+            <!-- JS orqali to'ldiriladi -->
+        </div>
+        <div class="drawer-footer" id="cartFooter">
+            <div class="cart-summary-row">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">0 so'm</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="proceedCheckoutBtn">
+                Buyurtmani rasmiylashtirish <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- SEVIMLILAR YON PANELI (WISHLIST DRAWER) -->
+    <aside class="side-drawer" id="wishlistDrawer">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-heart text-pink"></i> Sevimli mahsulotlar</h3>
+            <button class="close-drawer-btn" id="closeWishlistBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="wishlistItemsContainer">
+            <!-- JS orqali to'ldiriladi -->
+        </div>
+    </aside>
+
+    <!-- MAHSULOTNI TEZKOR KO'RISH MODALI (QUICK VIEW MODAL) -->
+    <div class="modal-box" id="quickViewModal">
+        <button class="modal-close-btn" id="closeQuickViewBtn"><i class="fa-solid fa-xmark"></i></button>
+        <div class="quick-view-content" id="quickViewContent">
+            <!-- JS orqali mahsulot tafsilotlari yuklanadi -->
+        </div>
+    </div>
+
+    <!-- BUYURTMA RASMIYLASHTIRISH MODALI (CHECKOUT MODAL) -->
+    <div class="modal-box checkout-modal" id="checkoutModal">
+        <button class="modal-close-btn" id="closeCheckoutBtn"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-header-title">
+            <span class="modal-pill">Tezkor rasmiylashtirish</span>
+            <h3>Buyurtma ma'lumotlarini kiriting</h3>
+            <p>Operatorimiz 5 daqiqa ichida bog'lanib buyurtmani tasdiqlaydi.</p>
+        </div>
+        <form id="checkoutForm" class="checkout-form">
+            <div class="form-group">
+                <label for="orderName">Ism va familiyangiz *</label>
+                <input type="text" id="orderName" placeholder="Masalan: Muhammadumar Aliyev" required>
+            </div>
+            <div class="form-group">
+                <label for="orderPhone">Telefon raqamingiz *</label>
+                <input type="tel" id="orderPhone" placeholder="+998 90 123 45 67" required>
+            </div>
+            <div class="form-group">
+                <label for="orderCity">Hudud / Shahar *</label>
+                <select id="orderCity" required>
+                    <option value="Toshkent shahri">Toshkent shahri (Bepul yetkazish)</option>
+                    <option value="Toshkent viloyati">Toshkent viloyati</option>
+                    <option value="Samarqand">Samarqand</option>
+                    <option value="Buxoro">Buxoro</option>
+                    <option value="Farg'ona">Farg'ona</option>
+                    <option value="Andijon">Andijon</option>
+                    <option value="Namangan">Namangan</option>
+                    <option value="Xorazm">Xorazm</option>
+                    <option value="Qashqadaryo">Qashqadaryo</option>
+                    <option value="Surxondaryo">Surxondaryo</option>
+                    <option value="Navoiy">Navoiy</option>
+                    <option value="Jizzax">Jizzax</option>
+                    <option value="Sirdaryo">Sirdaryo</option>
+                    <option value="Qoraqalpog'iston">Qoraqalpog'iston Respublikasi</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="orderPayment">To'lov turi *</label>
+                <select id="orderPayment">
+                    <option value="Naqd pul (Qabul qilganda)">Naqd pul (Mahsulotni olganda)</option>
+                    <option value="Karta orqali (Uzcard / Humo)">Karta orqali (Uzcard / Humo)</option>
+                    <option value="Muddatli to'lov (0% boshlang'ich)">Muddatli to'lov (12 oygacha)</option>
+                </select>
+            </div>
+            <div class="checkout-total-bar">
+                <span>To'lanadigan summa:</span>
+                <strong id="checkoutModalTotal">0 so'm</strong>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+                <i class="fa-solid fa-check-circle"></i> Buyurtmani tasdiqlash
+            </button>
+        </form>
+    </div>
+
+    <!-- XABARNOMALAR KONTEYNERI (TOAST NOTIFICATIONS) -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Asosiy JavaScript fayl -->
+    <script src="main.js"></script>
+</body>
+</html> 
+
